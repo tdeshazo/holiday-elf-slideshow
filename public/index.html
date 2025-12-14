@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Christmas Photo & Video Kiosk</title>
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0, user-scalable=no"
+  />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link rel="stylesheet" href="src/styles/main.css" />
+</head>
+<body>
+  <div class="page">
+    <div class="left">
+      <div class="eyebrow">Nutty &amp; Sprinkles</div>
+      <h1 id="titleText">Better Than VR!</h1>
+      <p class="subtitle">
+        We got stuck in the computer thingy. <b>Don't worry!</b> It <i>was</i> scary at first, but we think we got the hang of it! Check out all of our adventures!
+      </p>
+      <img class="elf" src="assets/elf.png" width="300" height="300" alt="Nutty and Sprinkles" />
+      <div class="controls">
+        <button id="prevBtn" class="secondary">Previous</button>
+        <button id="nextBtn">Next</button>
+      </div>
+    </div>
+
+    <div class="right">
+      <div class="image-frame" id="imageFrame">
+        <img id="photo" src="" alt="Slideshow image" />
+        <video id="video" playsinline muted loop preload="auto"></video>
+        <div class="image-overlay"></div>
+        <div class="indicator" id="indicatorDots"></div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="src/scripts/main.js"></script>
+</body>
+</html>
